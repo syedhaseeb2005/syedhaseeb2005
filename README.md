@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=700&lines=Full+Stack+Developer+%40+Weblinx+Solutions;Laravel+%26+MySQL+Backend+Engineer;React.js+%26+Next.js+Frontend+Builder;MERN+Stack+Developer+%7C+REST+API+Architect" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=700&lines=Full+Stack+Developer+%26+API+Architect;Laravel+%26+MySQL+Backend+Engineer;React.js+%26+Next.js+Frontend+Builder;MERN+Stack+Developer+%7C+Scalable+Web+Apps" alt="Typing SVG" />
   </a>
 </div>
 
@@ -24,7 +24,7 @@
 
 ```ts
 const haseeb = {
-  role: "Laravel Developer @ Weblinx Solutions (Jun 2024 – Present)",
+  role: "Full Stack Developer (Laravel · React.js · MERN · MySQL)",
   location: "Karachi, Pakistan 🇵🇰",
   education: "BSCS (6th Semester) @ Iqra University",
   certification: "MERN Stack Development @ Saylani Institute",
@@ -73,16 +73,16 @@ const haseeb = {
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=syedhaseeb2005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedhaseeb2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=syedhaseeb2005&theme=tokyonight" alt="Profile Details" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=syedhaseeb2005&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=syedhaseeb2005&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=syedhaseeb2005&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=syedhaseeb2005&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff" alt="Activity Graph" />
 </p>
 
 <div align="center">
